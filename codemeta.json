@@ -2,11 +2,19 @@
   "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
   "@type": "SoftwareSourceCode",
   "name": "MOF Descriptor Grammar",
-  "description": "Representation-centric audit pipeline and figure-regeneration assets for MOF adsorption machine-learning benchmarks.",
+  "description": "Representation-centric audit pipeline for MOF adsorption machine-learning benchmarks.",
   "codeRepository": "https://github.com/Asgari-research/mof-descriptor-grammar",
   "license": "https://spdx.org/licenses/MIT",
   "programmingLanguage": "Python",
   "runtimePlatform": "Python >=3.10",
+  "keywords": [
+    "metal-organic frameworks",
+    "MOF",
+    "adsorption",
+    "machine learning",
+    "descriptors",
+    "ARC-MOF"
+  ],
   "author": [
     {
       "@type": "Person",
