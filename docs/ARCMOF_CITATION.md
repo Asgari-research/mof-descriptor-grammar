@@ -1,0 +1,22 @@
+# ARC--MOF citation
+
+Use this citation for the original ARC--MOF source:
+
+```bibtex
+@article{burner2023arcmof,
+  title={ARC--MOF: A Diverse Database of Metal--Organic Frameworks with DFT-Derived Partial Atomic Charges and Descriptors for Machine Learning},
+  author={Burner, Jake and Luo, Jun and White, Andrew and Mirmiran, Adam and Kwon, Ohmin and Boyd, Peter G. and Maley, Stephen and Gibaldi, Marco and Simrod, Scott and Ogden, Victoria and Woo, Tom K.},
+  journal={Chemistry of Materials},
+  volume={35},
+  number={3},
+  pages={900--916},
+  year={2023},
+  doi={10.1021/acs.chemmater.2c02485}
+}
+```
+
+Manuscript citation command:
+
+```tex
+\citep{burner2023arcmof}
+```

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated manuscript, the ARC-MOF data source, and this software repository."
+title: "MOF Descriptor Grammar: Representation-Centric Auditing of MOF Adsorption Machine Learning"
+authors:
+  - family-names: "Hadji-Thomas"
+    given-names: "Andre"
+  - family-names: "Abaei"
+    given-names: "Shayan"
+  - family-names: "Di Bella"
+    given-names: "Angelo"
+  - family-names: "Asgari"
+    given-names: "Mehrdad"
+year: 2026
+repository-code: "https://github.com/Asgari-research/mof-descriptor-grammar"
+license: "MIT"
+preferred-citation:
+  type: article
+  title: "The Representation Defines the Evidence: A Descriptor Grammar for Chemically Auditable MOF Adsorption Machine Learning"
+  authors:
+    - family-names: "Hadji-Thomas"
+      given-names: "Andre"
+    - family-names: "Abaei"
+      given-names: "Shayan"
+    - family-names: "Di Bella"
+      given-names: "Angelo"
+    - family-names: "Asgari"
+      given-names: "Mehrdad"
+  year: 2026
