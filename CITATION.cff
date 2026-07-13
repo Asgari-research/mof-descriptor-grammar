@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite the associated manuscript, the ARC-MOF data source, and this software repository."
+message: "If you use this repository, please cite the associated manuscript, the ARC-MOF data source, and this software/data repository."
 title: "MOF Descriptor Grammar: Representation-Centric Auditing of MOF Adsorption Machine Learning"
 authors:
   - family-names: "Hadji-Thomas"
