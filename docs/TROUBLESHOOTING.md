@@ -42,7 +42,3 @@ or:
 ```bash
 python src/mof_representation_audit_pipeline.py --import-diagnostics --smoke-test
 ```
-
-## GitHub rejects a large file
-
-Use Git LFS or an external archive for large raw/generated files. Do not force large `outputs/`, checkpoints, or prediction folders into normal Git history.
