@@ -216,3 +216,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MOF descriptor grammar generated outputs
+outputs/
+mof_descriptor_audit_outputs/
+*_trace.txt
+*.pkl
+*.pickle
+*.joblib
+*.parquet
+*.feather
+*.gz
+
+# Keep the included compressed central data table, but avoid accidental generated CSV dumps
+!data/raw/arc_mof/clean_data.zip
