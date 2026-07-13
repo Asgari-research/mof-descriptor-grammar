@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """
-Descriptors Before Algorithms: representation-centric audit of MOF adsorption ML
+MOF Descriptor Grammar: representation-centric audit of MOF adsorption ML
 ===============================================================================
 
 Public reproducibility script for a descriptor/model factorial benchmark on
@@ -124,7 +124,7 @@ for _var in [
     _early_os.environ.setdefault(_var, "1")
 
 _EARLY_HELP = r"""
-Descriptors Before Algorithms: ARC-MOF representation audit pipeline
+MOF Descriptor Grammar: ARC-MOF representation audit pipeline
 
 Common commands
 ---------------
@@ -763,14 +763,36 @@ def timestamp() -> str:
 # =============================================================================
 
 def discover_inputs(input_dir: Path) -> Dict[str, Path]:
-    """Find expected CSV files in the input directory."""
+    """Find expected input files in the input directory.
+
+    CSV files are preferred, but a single-file ZIP archive with the same stem is
+    also accepted. This lets the public repository keep ``clean_data.zip`` under
+    version control while the pipeline still reads it through ``pandas.read_csv``.
+    For example, ``clean_data.csv`` and ``clean_data.zip`` are both valid inputs
+    for the ``clean`` table.
+    """
     found = {}
     for key, fname in EXPECTED_FILES.items():
-        p = input_dir / fname
-        if p.exists():
-            found[key] = p
+        expected = input_dir / fname
+        candidates = [expected]
+        if fname.lower().endswith(".csv"):
+            candidates.append(input_dir / (Path(fname).stem + ".zip"))
+            candidates.append(input_dir / (fname + ".zip"))
+
+        selected = None
+        for candidate in candidates:
+            if candidate.exists():
+                selected = candidate
+                break
+
+        if selected is not None:
+            found[key] = selected
         else:
-            logging.warning("Expected input file not found: %s", p)
+            logging.warning(
+                "Expected input file not found for %s. Looked for: %s",
+                key, ", ".join(str(c) for c in candidates),
+            )
+
     required = ["clean"]
     missing_required = [key for key in required if key not in found]
     if missing_required:

@@ -1,5 +1,12 @@
 # Source code
 
-`mof_representation_audit_pipeline.py` is the full representation-centric benchmark workflow. It expects the ARC--MOF-derived input CSV files described in `data/README.md` and writes checkpoints, metrics, predictions, shortlists, figure data, tables, and quality-control summaries.
+`mof_representation_audit_pipeline.py` is the representation-centric benchmark workflow used for the MOF descriptor-grammar audit.
 
-Use the figure-regeneration package for plotting-only reproduction when the full raw input tables are not available locally.
+The script expects an input directory containing `clean_data.csv` or `clean_data.zip`; optional geometry/topology/cluster CSV files are used when available. Outputs are written under the path supplied with `--output-dir`.
+
+Useful commands from the repository root:
+
+```bash
+python src/mof_representation_audit_pipeline.py --check-startup
+python src/mof_representation_audit_pipeline.py --input-dir data/raw/arc_mof --output-dir outputs/smoke_test --smoke-test --n-jobs 1
+```

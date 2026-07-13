@@ -1,18 +1,17 @@
 # Release checklist
 
-Before making the repository public or linking it from the manuscript:
+Before linking this repository from the manuscript or a public release:
 
-- [ ] README title matches manuscript title.
+- [ ] README title matches the manuscript title.
 - [ ] `CITATION.cff` has correct author spelling: Andre Hadji-Thomas, Shayan Abaei, Angelo Di Bella, Mehrdad Asgari.
 - [ ] ARC--MOF citation is present in README, data docs, and manuscript.
-- [ ] `references.bib` contains `burner2023arcmof`.
-- [ ] Large files are intentionally included or intentionally excluded.
-- [ ] `clean_data.csv` redistribution decision is documented.
-- [ ] Figure 3 is unified and manuscript path points to `Figure_3_variance_decomposition_unified_arial.pdf`.
-- [ ] Structural panel is Figure 7 if retained in the main manuscript.
+- [ ] Manuscript bibliography contains `burner2023arcmof`.
+- [ ] `data/raw/arc_mof/clean_data.zip` is intentionally included.
+- [ ] Optional auxiliary input files are either included or clearly documented as optional.
 - [ ] No local Windows paths remain in public documentation.
-- [ ] No personal/private paths, emails, API keys, or unpublished collaborator data are committed.
+- [ ] No private data, credentials, unpublished collaborator notes, or local output folders are committed.
 - [ ] `python scripts/check_repository_layout.py` passes.
-- [ ] Main and SI compile from `manuscript_assets/`.
+- [ ] `python -m py_compile src/mof_representation_audit_pipeline.py` passes.
+- [ ] A smoke test has been run, or the reason it was not run is documented.
 - [ ] Repository URL in the manuscript is correct.
-- [ ] Release tag created, e.g. `v1.0.0-submission`.
+- [ ] A release tag is created if required, for example `v1.0.0-submission`.

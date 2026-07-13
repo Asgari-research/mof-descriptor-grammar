@@ -1,24 +1,33 @@
-# Figure generation and redraw workflow
+# Figure generation status
 
-The current main figures in `manuscript_assets/figures/main/` are the manuscript-ready versions.
+This lean repository does not currently contain the separate manuscript figure-regeneration workflow or exported figure-source tables.
 
-For future redraws:
-
-1. Place the figure-source data under `figure_regeneration/source_data/`.
-2. Run `figure_regeneration/draw_all_figures.py`.
-3. Compare regenerated files with manuscript figures.
-4. Copy final selected outputs into `manuscript_assets/figures/main/` and `manuscript_assets/figures/si/`.
-
-## Current main figure mapping
+The benchmark pipeline can generate figures and figure-source tables during a run under the selected `--output-dir`, typically in:
 
 ```text
-Figure 1  figures/main/Figure_1_conceptual_design_elegant.png
-Figure 2  figures/main/Figure_2_performance_matrix_arial.pdf
-Figure 3  figures/main/Figure_3_variance_decomposition_unified_arial.pdf
-Figure 4  figures/main/Figure_4_ranking_stability_arial.pdf
-Figure 5  figures/main/Figure_5_screening_consequence_map_arial.pdf
-Figure 6  figures/main/Figure_6_descriptor_model_interaction_atlas_arial.pdf
-Figure 7  figures/main/Figure_7_structural_representation_audit.pdf
+outputs/<run_name>/figures/
+outputs/<run_name>/figure_data/
+outputs/<run_name>/tables/
 ```
 
-Figure 3 is intentionally unified as one PDF containing both the primary decomposition and metric-robustness panels.
+If a separate curated figure-redraw package is later added to this repository, document it here with:
+
+1. the exact folder path;
+2. the required source-data files;
+3. the redraw command;
+4. the expected output filenames;
+5. how those files map to the manuscript figures.
+
+Current main-figure filenames used in the manuscript draft are:
+
+```text
+Figure_1_conceptual_design_elegant.png
+Figure_2_performance_matrix_arial.pdf
+Figure_3_variance_decomposition_unified_arial.pdf
+Figure_4_ranking_stability_arial.pdf
+Figure_5_screening_consequence_map_arial.pdf
+Figure_6_descriptor_model_interaction_atlas_arial.pdf
+Figure_7_structural_representation_audit.pdf
+```
+
+Figure 3 is intentionally treated as one unified figure containing both the primary decomposition and the metric-robustness panel.
