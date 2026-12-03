@@ -147,7 +147,7 @@ The workflow is restart-safe. Completed job checkpoints are reused unless `--for
 
 ## Figure regeneration
 
-This lean repository does not currently include the separate manuscript figure-redraw workflow or exported figure-source tables. If the figure-regeneration assets are added later, document their exact location and expected commands in `docs/FIGURE_GENERATION.md`.
+The separate score-level verification workflow and archived numerical source tables are documented in `reproduction/README.md`. The complete final figure-generation workflow and all selected candidate-level prediction extracts are not included in this release. Consequently, the supplied materials should not be described as a complete regeneration workflow for every publication figure.
 
 ## Citation
 
