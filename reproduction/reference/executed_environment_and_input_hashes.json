@@ -1,0 +1,67 @@
+{
+  "python_version": "3.11.14 | packaged by conda-forge | (main, Jan 26 2026, 23:39:55) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26100-SP0",
+  "versions": {
+    "numpy": "2.4.2",
+    "pandas": "3.0.1",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "joblib": "1.5.3",
+    "lightgbm": "4.7.0"
+  },
+  "thread_env": {
+    "OMP_NUM_THREADS": "8",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "scope": {
+    "targets": [
+      "uptake(mmol/g) CO2 at 0.015 bar",
+      "uptake(mmol/g) CO2 at 0.15 bar",
+      "uptake(mmol/g) methane at 5.8 bar",
+      "uptake(mmol/g) methane at 65 bar"
+    ],
+    "descriptor": "D6_redundancy_reduced_geometry",
+    "models": [
+      "Dummy_mean",
+      "Ridge",
+      "ElasticNet",
+      "SGDRegressor_robust_linear",
+      "DecisionTree_shallow",
+      "RandomForest",
+      "ExtraTrees",
+      "KNN_landmark",
+      "MLP_shallow",
+      "LightGBM"
+    ],
+    "splits": [
+      "random",
+      "topology_grouped",
+      "geometry_cluster_grouped",
+      "metal_cluster_grouped",
+      "functional_cluster_grouped",
+      "linker_cluster_grouped"
+    ],
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "expected_jobs": 1200,
+    "n_jobs": 8
+  },
+  "central_input_sha256": "c00484b82d3d976402831f8370b0402db3a2644c9ea7d01a43c3d922c00a2126",
+  "clean_csv_sha256": "31f059ca51c515ca758395a91af98679eca894194dbac8c61ffbd253dfd1c9c5",
+  "auxiliary_sha256": {
+    "all_topology_lists.csv": "45da21661379feb1845da2aef9590538e3f625138c2c75a0d1ea5dd88860dd68",
+    "flig-clusters.csv": "fde5bf108cf0fb011e14219a25f743afca57fca2f49bd53965bfc9d273809a8a",
+    "mc-clusters.csv": "97127ec398450b83cd151ae3c7079af1bd5e91b4c2ee80bb368bfe72adc7ad6f",
+    "geo-clusters.csv": "1ac9be73e475f6cd2f3d558407dc710817180cfd685595de504f02dc965a7619",
+    "func-clusters.csv": "14cc80f5b1c7315028ecd796886acda3d791fa73f846597143d2e1b6106964f4"
+  },
+  "training_script_sha256": "26b859b6075537b045d0d401667781e5d10df7d1708682233f246ab9df73b29b"
+}

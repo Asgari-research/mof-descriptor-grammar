@@ -1,0 +1,37 @@
+[
+  {
+    "file": "all_topology_lists.csv",
+    "bytes": 11683716,
+    "expected": "md5:14da9901247d08e450fb31d84c6ac912",
+    "observed": "md5:14da9901247d08e450fb31d84c6ac912",
+    "pass": true
+  },
+  {
+    "file": "flig-clusters.csv",
+    "bytes": 21787993,
+    "expected": "md5:b58a0b8b608a76c9ba87457d18c9f01f",
+    "observed": "md5:b58a0b8b608a76c9ba87457d18c9f01f",
+    "pass": true
+  },
+  {
+    "file": "mc-clusters.csv",
+    "bytes": 21200601,
+    "expected": "md5:01cfac0b7ef5baf8532e70a599a55b9c",
+    "observed": "md5:01cfac0b7ef5baf8532e70a599a55b9c",
+    "pass": true
+  },
+  {
+    "file": "geo-clusters.csv",
+    "bytes": 24172478,
+    "expected": "md5:82df1c16d0b7bff9eca621f20da272a7",
+    "observed": "md5:82df1c16d0b7bff9eca621f20da272a7",
+    "pass": true
+  },
+  {
+    "file": "func-clusters.csv",
+    "bytes": 18684175,
+    "expected": "md5:b122413fe5015b9735a3e3d4f9856344",
+    "observed": "md5:b122413fe5015b9735a3e3d4f9856344",
+    "pass": true
+  }
+]
