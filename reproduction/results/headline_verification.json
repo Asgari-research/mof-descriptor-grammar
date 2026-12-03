@@ -1,0 +1,44 @@
+{
+  "historical_robustness_cells_verified": 30,
+  "historical_rows": 7200,
+  "updated_rows": 7200,
+  "historical_type2_fractions": {
+    "C(target_short)": 6.851565220817654e-29,
+    "C(split)": 0.025498483455083362,
+    "C(descriptor_family)": 0.17458433169223528,
+    "C(model)": 0.21209326527169364,
+    "C(descriptor_family):C(model)": 0.02769079581377835,
+    "Residual": 0.5601331237672093
+  },
+  "historical_target_mean_normalized_rmse": {
+    "CH4_5p8bar": 1.0000000000000002,
+    "CH4_65bar": 1.0000000000000002,
+    "CO2_0p015bar": 0.9999999999999999,
+    "CO2_0p15bar": 1.0
+  },
+  "updated_target_mean_normalized_rmse": {
+    "CH4_5p8bar": 1.0000000000000002,
+    "CH4_65bar": 1.0,
+    "CO2_0p015bar": 0.9999999999999999,
+    "CO2_0p15bar": 0.9999999999999999
+  },
+  "model_tau_mean": 0.6293827160493826,
+  "model_tau_median": 0.6888888888888888,
+  "model_tau_count": 1800,
+  "descriptor_tau_count": 5400,
+  "descriptor_tau_undefined": 1080,
+  "descriptor_tau_defined": 4320,
+  "RF_RMSE_wins": 554,
+  "D5_RMSE_wins": 819,
+  "historical_mean_cross_pipeline_jaccard": 0.31168950481425345,
+  "historical_mean_oracle_top5_jaccard": 0.2905946657121031,
+  "pairwise_overlap_rows": 637200,
+  "fig2_cells": 240,
+  "fig2_values_outside_0p4_1p6": 23,
+  "fig2_min": 0.3638503830637435,
+  "fig2_max": 2.6057168202105974,
+  "D6_eight_feature_contexts": 29,
+  "D6_nine_feature_contexts": 1,
+  "training_script_sha256": "26b859b6075537b045d0d401667781e5d10df7d1708682233f246ab9df73b29b",
+  "scope": "Score-level reproduction only; no model fitting, no material-level historical shortlist reconstruction."
+}
