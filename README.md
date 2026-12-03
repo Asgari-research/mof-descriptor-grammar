@@ -10,7 +10,7 @@ The workflow compares compact geometry, full geometry, topology-only, geometry-p
 
 ## Historical and corrected benchmark workflows
 
-The original benchmark implementation is preserved at commit `08bc9382e88df2989da0f9bb4ea532dcd243019d`. This historical implementation uses cohort-level D6 correlation pruning and ordinal ranking positions and should not be treated as the final corrected D6 or tie-aware ranking workflow.
+This historical implementation uses cohort-level D6 correlation pruning and ordinal ranking positions and should not be treated as the final corrected D6 or tie-aware ranking workflow.
 
 The `reproduction/` directory contains the archived corrected D6 training script, a separate score-level verification program, archived numerical records and input and environment provenance.
 
