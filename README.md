@@ -8,6 +8,21 @@ This repository supports a representation-centric audit of metal--organic framew
 
 The workflow compares compact geometry, full geometry, topology-only, geometry-plus-topology, and redundancy-reduced descriptor families across adsorption targets, model families, split definitions, and random seeds.
 
+## Historical and corrected benchmark workflows
+
+The original benchmark implementation is preserved at commit `08bc9382e88df2989da0f9bb4ea532dcd243019d`. This historical implementation uses cohort-level D6 correlation pruning and ordinal ranking positions and should not be treated as the final corrected D6 or tie-aware ranking workflow.
+
+The `reproduction/` directory contains the archived corrected D6 training script, a separate score-level verification program, archived numerical records and input and environment provenance.
+
+The updated benchmark score grid combines 6,000 historical D1–D5 score records with 1,200 corrected D6 score records obtained through training-partition-specific feature selection. The historical six-family variance-decomposition and cross-family screening summaries are retained separately as descriptive evidence.
+
+The score-level verification program calculates tie-aware Kendall tau-b directly from aligned raw RMSE vectors and retains undefined correlations as NA. Mean-error normalisation divides each benchmark error by the mean benchmark error for the corresponding adsorption target, not by mean simulated uptake.
+
+See `reproduction/README.md` for the numerical verification commands, required inputs, workflow versions and limitations.
+
+The supplied reproducibility materials support the documented score-level analyses. They do not constitute a complete raw-data reconstruction, historical material-level prediction archive or end-to-end regeneration workflow for every final publication figure.
+
+
 ## Repository contents
 
 This is the lean public repository for the computational workflow. It currently contains:
